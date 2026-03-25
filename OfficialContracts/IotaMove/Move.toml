@@ -1,0 +1,10 @@
+[package]
+name = "trace_shack"
+version = "0.0.1"
+published-at = "0x0"
+
+[addresses]
+trace_shack = "0x0"
+
+[dependencies]
+Iota = { local = "../../iota-repo/crates/iota-framework/packages/iota-framework" }

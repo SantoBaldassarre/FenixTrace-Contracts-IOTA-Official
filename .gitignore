@@ -1,0 +1,33 @@
+node_modules/
+.DS_Store
+**/.DS_Store
+/OfficialContracts/IotaMove/.move/
+/OfficialContracts/IotaMove/build/
+/OfficialContracts/IotaMove/target/
+*.log
+# Local IOTA CLI Config and Data
+.iota/
+iota-repo/
+*.keystore
+# Generated scripts
+iota.sh
+
+# Large binaries and tools
+bin/
+iota-data-ingestion
+iota-faucet
+iota-graphql-rpc
+iota-indexer
+iota-node
+iota-tool
+iota-v1.17.1-rc-macos-arm64.tgz
+move-analyzer
+ey.txt
+old.txt
+WALLET_KEYS_LOCAL.md
+deployment.json
+**/deployment.json
+**/config_temp/
+.crates.toml
+.crates2.json
+.move/

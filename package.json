@@ -1,0 +1,18 @@
+{
+  "name": "trace-shack-iota",
+  "version": "1.0.0",
+  "description": "IOTA Smart Contracts and Deployment Tools for TraceShack",
+  "scripts": {
+    "postinstall": "node scripts/setup.js",
+    "testnet:status": "./iota.sh client objects",
+    "testnet:faucet": "./iota.sh client faucet",
+    "testnet:deploy": "./iota.sh client publish --gas-budget 200000000 OfficialContracts/IotaMove",
+    "iota": "./iota.sh"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "tar": "^7.5.9"
+  },
+  "author": "Santo Baldassarre",
+  "license": "ISC"
+}
