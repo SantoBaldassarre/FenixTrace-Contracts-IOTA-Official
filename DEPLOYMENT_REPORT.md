@@ -1,5 +1,27 @@
 # Report di Deployment - TraceShackContracts-IOTA
 
+## Upgrade 2026-04-18 (v0.0.2)
+
+Il package `0x3f76…ec9b` è stato aggiornato via `iota client upgrade`
+aggiungendo due nuovi moduli:
+
+- `trace_shack::notarization` — emette `NotarizationRecorded` per ogni
+  azione (label / red_flag / did) con `content_hash`, `entity_reference`
+  e `source_tx_digest`.
+- `trace_shack::did_registry` — crea uno shared `DidRecord` per company
+  con eventi `DidRegistered`, `DidDocumentUpdated`, `DidStatusChanged`.
+  L'object ID del `DidRecord` è il suffisso DID risolvibile
+  (`did:iota:testnet:<object_id>`).
+
+**Nuovo Package ID (v2)**: `0x1dc4a99e745f29305b879f0b8872988efa1f48b8de30e3770b9cb19ed29a9c96`
+
+L'`UpgradeCap` (`0xb931…20c8`) rimane a version 2 e può essere usato per
+futuri upgrade. Gli oggetti esistenti (MasterFactory
+`0x2fd5…e538`) creati sotto la v1 restano pienamente compatibili coi
+moduli v2 grazie alle regole di upgrade di IOTA Move.
+
+Costo upgrade: ~0.195 IOTA di gas.
+
 ## Data: 2026-02-24
 
 ### 1. Pacchetto Pubblicato (Package)

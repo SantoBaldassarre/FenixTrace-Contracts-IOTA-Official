@@ -1,13 +1,17 @@
 [package]
 name = "trace_shack"
 version = "0.0.2"
-# Set to the current on-chain package ID so `iota client upgrade` knows
-# what to replace. Published modules are now: master_factory,
-# company_supply_chain, product_red_flag_manager, notarization, did_registry.
-published-at = "0x3f760057b09f39c7f1b50d3cf82aa9a139244ed14263596ca638a25e5d16ec9b"
+# Set to the latest on-chain package ID so the next `iota client upgrade`
+# knows which version to replace. v2 shipped on 2026-04-18 and added the
+# `notarization` and `did_registry` modules on top of v1.
+# Original package ID (v1): 0x3f760057b09f39c7f1b50d3cf82aa9a139244ed14263596ca638a25e5d16ec9b
+published-at = "0x1dc4a99e745f29305b879f0b8872988efa1f48b8de30e3770b9cb19ed29a9c96"
 
 [addresses]
-trace_shack = "0x3f760057b09f39c7f1b50d3cf82aa9a139244ed14263596ca638a25e5d16ec9b"
+# Must stay 0x0 so `iota client publish/upgrade` assigns the actual package
+# address at publication time. `published-at` above tells the upgrade flow
+# which existing package to replace.
+trace_shack = "0x0"
 
 # Dependencies on Iota, IotaSystem, MoveStdlib and Stardust are resolved
 # automatically by the `iota move build` toolchain against the framework
